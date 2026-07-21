@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # FourPage
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.1.
@@ -57,3 +58,7 @@ Angular CLI does not come with an end-to-end testing framework by default. You c
 ## Additional Resources
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+=======
+# angular-four-page-website
+A modern responsive Angular web application featuring a clean UI, reusable components, responsive layouts, and production-ready project structure.
+>>>>>>> 668fec7ac579d81530badfc95f7e6816071cce75
